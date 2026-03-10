@@ -1,0 +1,41 @@
+import "./App.css";
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-top: 20px;
+}
+
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  background-color: #007bff;
+  padding: 8px 15px;
+  margin: 0 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #0056b3;
+}
+
+.page-container {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  margin: 40px auto;
+  width: 60%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
